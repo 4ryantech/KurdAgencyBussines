@@ -2,8 +2,8 @@
 <html lang="ku" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Kurd Agency | Official</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurd Agency | Official Hub</title>
 
     <script>
     !function (w, d, t) {
@@ -11,10 +11,11 @@
     var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
     ;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
 
-      ttq.load('D6SKS0RC77UCO0T900UG'); // بەیس کۆدە نوێیەکە
+      ttq.load( 'D6SKS0RC77UCO0T900UG' ); 
       ttq.page();
     }(window, document, 'ttq');
     </script>
+
     <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -27,174 +28,83 @@
     fbq('init', '1799292487399379'); 
     fbq('track', 'PageView');
     </script>
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1799292487399379&ev=PageView&noscript=1"/></noscript>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 
     <style>
-        :root {
-            --gold: #facc15;
-            --glass: rgba(15, 23, 42, 0.85);
-        }
-
-        * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-        
-        html, body { 
-            height: 100%; 
-            width: 100%; 
-            overflow: hidden; 
-            background: #020617;
-        }
-
+        * { box-sizing: border-box; }
         body { 
-            background-image: radial-gradient(circle at 50% 10%, #1e293b, #020617);
-            font-family: 'Segoe UI', Tahoma, sans-serif; 
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
             display: flex; 
             justify-content: center; 
-            align-items: center;
-        }
-
-        .container {
-            width: 85%;
-            max-width: 340px;
-            height: 80vh; /* مەودای لێوارەکان دەپارێزێت */
-            display: flex;
-            flex-direction: column;
-            justify-content: center; 
-            gap: 20px;
-        }
-
-        /* بەشی سەرەوە - بچووک و دوور لە لێوار */
-        .brand-box {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 10px;
-            border-radius: 15px;
-            text-align: center;
-            margin-bottom: 5px;
-        }
-
-        h1 { 
-            font-size: 1.1rem; 
-            color: #fff;
-            font-weight: 800;
-            letter-spacing: 2px;
-        }
-
-        .sub-title {
-            text-align: center;
-            color: var(--gold);
-            font-weight: 600;
-            font-size: 0.8rem;
-            opacity: 0.8;
-            margin-top: 5px;
-        }
-
-        /* دوگمەکان */
-        .links {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        .btn {
-            display: flex; 
             align-items: center; 
-            background: var(--glass);
-            border: 1px solid rgba(255,255,255,0.06);
-            padding: 14px 20px;
-            border-radius: 20px;
-            text-decoration: none;
-            color: #fff;
-            font-size: 1rem;
-            font-weight: 600;
-            transition: 0.3s;
+            min-height: 100vh; 
+            color: white; 
         }
-
-        /* جوڵەی لۆگۆکان */
-        .btn i {
-            font-size: 1.7rem;
-            margin-left: 15px;
-            animation: moveIcon 2.5s infinite ease-in-out;
+        .glass-card { 
+            width: 92%; 
+            max-width: 420px; 
+            background: rgba(255, 255, 255, 0.03); 
+            padding: 45px 25px; 
+            border-radius: 40px; 
+            text-align: center; 
+            border: 1px solid rgba(255, 255, 255, 0.1); 
+            backdrop-filter: blur(20px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
         }
-
-        @keyframes moveIcon {
-            0%, 100% { transform: scale(1); }
-            50% { transform: scale(1.15) rotate(8deg); }
-        }
-
-        .btn span { flex-grow: 1; text-align: right; }
-
-        /* لۆگۆ ملەوەنەکان */
-        .whatsapp i { color: #25D366; } 
-        .viber i { color: #7360f2; } 
-        .snapchat i { color: #FFFC00; text-shadow: 0 0 5px rgba(0,0,0,0.3); } 
-        .instagram i { 
-            background: -webkit-linear-gradient(#f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+        h1 { 
+            font-size: 2.8rem; 
+            margin: 0 0 10px 0;
+            background: linear-gradient(to right, #facc15, #f59e0b); 
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-        } 
-        .telegram i { color: #0088cc; }
-
-        /* فۆتەری خوارەوە */
-        .footer {
-            text-align: center;
-            padding-top: 10px;
+            font-weight: 900;
+            text-transform: uppercase;
         }
-
-        .footer b {
-            color: #fff;
-            font-size: 0.75rem;
-            display: block;
-            margin-bottom: 3px;
-            opacity: 0.6;
-        }
-
-        .footer p {
-            color: #ccc;
-            font-size: 0.7rem;
-            opacity: 0.4;
-        }
-
+        .agency-badge { color: #facc15; font-size: 1.1rem; margin-bottom: 25px; font-weight: bold; opacity: 0.9; }
+        .btn { display: flex; align-items: center; padding: 18px 22px; margin: 16px 0; border-radius: 20px; text-decoration: none; color: white; font-weight: 600; font-size: 1.1rem; transition: 0.4s ease; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .btn i { font-size: 1.6rem; margin-left: 15px; width: 35px; text-align: center; }
+        .btn span { flex-grow: 1; text-align: right; }
+        .btn:active { transform: scale(0.96); }
+        .whatsapp { color: #25D366; } .viber { color: #7360f2; } .snapchat { color: #FFFC00; } .instagram { color: #dc2743; } .telegram { color: #0088cc; }
+        .footer { margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 25px; }
+        .footer b { color: #facc15; display: block; margin-bottom: 8px; font-size: 1.1rem; }
+        .footer p { margin: 0; font-size: 0.95rem; opacity: 0.8; line-height: 1.6; }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        
-        <div class="header-group">
-            <div class="brand-box">
-                <h1>KURD AGENCY</h1>
-            </div>
-            <p class="sub-title">ڕێگایەکی پەیوەندی کردن هەڵبژێرە</p>
-        </div>
+    <div class="glass-card">
+        <h1>KURD AGENCY</h1>
+        <div class="agency-badge">ڕێگایەکی پەیوەندی کردن هەڵبژێرە</div>
 
-        <div class="links">
-            <a href="https://wa.me/9647510386174" class="btn whatsapp" onclick="ttq.track('Contact'); fbq('track', 'Contact');">
-                <i class="fab fa-whatsapp"></i> <span>واتسئەپ</span>
-            </a>
+        <a href="https://wa.me/9647510386174" class="btn" onclick="ttq.track('CompletePayment'); fbq('track', 'Purchase', {value: 1, currency: 'USD'});">
+            <i class="fab fa-whatsapp whatsapp"></i> <span>واتسئەپ</span>
+        </a>
 
-            <a href="viber://contact?number=9647510386174" class="btn viber" onclick="ttq.track('Contact'); fbq('track', 'Contact');">
-                <i class="fab fa-viber"></i> <span>ڤایبەر</span>
-            </a>
+        <a href="viber://contact?number=9647510386174" class="btn" onclick="ttq.track('CompletePayment'); fbq('track', 'Purchase', {value: 1, currency: 'USD'});">
+            <i class="fab fa-viber viber"></i> <span>ڤایبەر</span>
+        </a>
 
-            <a href="https://snapchat.com/t/WtUJ1FhJ" class="btn snapchat" onclick="ttq.track('Contact'); fbq('track', 'Contact');">
-                <i class="fab fa-snapchat"></i> <span>سناپچات</span>
-            </a>
+        <a href="https://snapchat.com/t/WtUJ1FhJ" class="btn" onclick="ttq.track('CompletePayment'); fbq('track', 'Purchase', {value: 1, currency: 'USD'});">
+            <i class="fab fa-snapchat snapchat"></i> <span>سناپچات</span>
+        </a>
 
-            <a href="https://instagram.com/aryann.tech" class="btn instagram" onclick="ttq.track('Contact'); fbq('track', 'Contact');">
-                <i class="fab fa-instagram"></i> <span>ئینستاگرام</span>
-            </a>
+        <a href="https://instagram.com/aryann.tech" class="btn" onclick="ttq.track('CompletePayment'); fbq('track', 'Purchase', {value: 1, currency: 'USD'});">
+            <i class="fab fa-instagram instagram"></i> <span>ئینستاگرام</span>
+        </a>
 
-            <a href="https://t.me/kurdagency1" class="btn telegram" onclick="ttq.track('Contact'); fbq('track', 'Contact');">
-                <i class="fab fa-telegram"></i> <span>تێلگرام</span>
-            </a>
-        </div>
+        <a href="https://t.me/kurdagency1" class="btn" onclick="ttq.track('CompletePayment'); fbq('track', 'Purchase', {value: 1, currency: 'USD'});">
+            <i class="fab fa-telegram telegram"></i> <span>تێلگرام</span>
+        </a>
 
         <div class="footer">
             <b>سوپاس بۆ هەڵبژاردنی کورد ئەجێنسی</b>
             <p>هەوڵ دەدەین بە باشترین شێوە هاوکارتان بین</p>
         </div>
-
     </div>
 
 </body>
