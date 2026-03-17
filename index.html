@@ -3,30 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Kurd Agency | Premium</title>
+    <title>Kurd Agency | Official</title>
 
     <script>
     !function (w, d, t) {
       w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
     var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
     ;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
-
-      ttq.load('D6SKS0RC77UCO0T900UG'); // ئەمە ئەو بەیس کۆدەیە کە ویستت
-      ttq.load('D612IDBC77UCVS97L37G'); 
+      ttq.load('D6SKS0RC77UCO0T900UG');
       ttq.page();
     }(window, document, 'ttq');
-    </script>
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1799292487399379'); 
-    fbq('track', 'PageView');
     </script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
@@ -34,7 +20,7 @@
     <style>
         :root {
             --gold: #facc15;
-            --glass-bg: rgba(15, 23, 42, 0.85);
+            --glass: rgba(15, 23, 42, 0.8);
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
@@ -47,85 +33,79 @@
         }
 
         body { 
-            background-image: 
-                radial-gradient(circle at 50% -20%, #1e293b, transparent),
-                radial-gradient(circle at 50% 120%, #0f172a, transparent);
+            background-image: radial-gradient(circle at 50% 10%, #1e293b, #020617);
             font-family: 'Segoe UI', Tahoma, sans-serif; 
             display: flex; 
             justify-content: center; 
             align-items: center;
         }
 
-        .wrapper {
-            width: 92%;
-            max-width: 450px;
-            height: 95vh;
+        .container {
+            width: 85%;
+            max-width: 340px;
+            height: 85vh;
             display: flex;
             flex-direction: column;
-            justify-content: space-evenly;
-            padding: 10px;
+            justify-content: space-between;
+            padding: 10px 0;
         }
 
-        /* بەشی سەرەوە */
-        .header {
+        /* بەشی سەرەوە - جیاکردنەوەی باکگراوەند */
+        .brand-box {
             background: rgba(255, 255, 255, 0.03);
             border: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 30px 10px;
-            border-radius: 35px;
-            backdrop-filter: blur(15px);
+            padding: 12px;
+            border-radius: 18px;
             text-align: center;
+            margin-bottom: 15px;
         }
 
         h1 { 
-            font-size: 2.8rem; 
+            font-size: 1.2rem; 
             color: #fff;
-            font-weight: 900;
-            letter-spacing: 1px;
-            margin-bottom: 8px;
+            font-weight: 800;
+            letter-spacing: 2px;
         }
 
         .sub-title {
+            text-align: center;
             color: var(--gold);
-            font-weight: 700;
-            font-size: 1.25rem;
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-bottom: 20px;
             opacity: 0.9;
         }
 
-        /* لیست و دوگمەکان */
-        .button-list {
+        /* دوگمەکان */
+        .links {
             display: flex;
             flex-direction: column;
-            gap: 12px;
+            gap: 10px;
         }
 
         .btn {
             display: flex; 
             align-items: center; 
-            background: var(--glass-bg);
-            border: 1px solid rgba(255,255,255,0.1);
-            padding: 22px 25px;
-            border-radius: 28px;
+            background: var(--glass);
+            border: 1px solid rgba(255,255,255,0.06);
+            padding: 14px 20px;
+            border-radius: 20px;
             text-decoration: none;
             color: #fff;
-            font-size: 1.35rem;
-            font-weight: 800;
-            transition: all 0.3s ease;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            font-size: 1rem;
+            font-weight: 600;
+            transition: 0.3s;
         }
 
-        .btn:active { transform: scale(0.96); }
-
-        /* جوڵەی لۆگۆکان - Pulse & Shake */
         .btn i {
-            font-size: 2.3rem;
+            font-size: 1.6rem;
             margin-left: 15px;
-            animation: moveLogo 2s infinite ease-in-out;
-            display: inline-block;
+            animation: moveIcon 2.5s infinite ease-in-out;
         }
 
-        @keyframes moveLogo {
-            0%, 100% { transform: scale(1) rotate(0deg); }
-            50% { transform: scale(1.2) rotate(8deg); }
+        @keyframes moveIcon {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1) rotate(5deg); }
         }
 
         .btn span { flex-grow: 1; text-align: right; }
@@ -139,54 +119,55 @@
         /* فۆتەر */
         .footer {
             text-align: center;
-            padding: 20px;
-            background: rgba(255,255,255,0.02);
-            border-radius: 30px;
-            border: 1px solid rgba(255,255,255,0.05);
+            margin-top: 10px;
         }
 
         .footer b {
-            color: var(--gold);
-            font-size: 1.15rem;
+            color: #fff;
+            font-size: 0.75rem;
             display: block;
-            margin-bottom: 6px;
+            margin-bottom: 3px;
+            opacity: 0.7;
         }
 
         .footer p {
-            color: #aaa;
-            font-size: 1rem;
+            color: #ccc;
+            font-size: 0.7rem;
+            opacity: 0.5;
         }
 
     </style>
 </head>
 <body>
 
-    <div class="wrapper">
+    <div class="container">
         
-        <div class="header">
-            <h1>KURD AGENCY</h1>
+        <div>
+            <div class="brand-box">
+                <h1>KURD AGENCY</h1>
+            </div>
             <p class="sub-title">ڕێگایەکی پەیوەندی کردن هەڵبژێرە</p>
         </div>
 
-        <div class="button-list">
-            <a href="https://wa.me/9647510386174" class="btn whatsapp" onclick="ttq.track('Contact'); fbq('track', 'Contact');">
-                <i class="fab fa-whatsapp"></i> <span>واتسئەپ</span>
+        <div class="links">
+            <a href="https://wa.me/9647510386174" class="btn" onclick="ttq.track('Contact');">
+                <i class="fab fa-whatsapp whatsapp"></i> <span>واتسئەپ</span>
             </a>
 
-            <a href="viber://contact?number=9647510386174" class="btn viber" onclick="ttq.track('Contact'); fbq('track', 'Contact');">
-                <i class="fab fa-viber"></i> <span>ڤایبەر</span>
+            <a href="viber://contact?number=9647510386174" class="btn" onclick="ttq.track('Contact');">
+                <i class="fab fa-viber viber"></i> <span>ڤایبەر</span>
             </a>
 
-            <a href="https://snapchat.com/t/WtUJ1FhJ" class="btn snapchat" onclick="ttq.track('Contact'); fbq('track', 'Contact');">
-                <i class="fab fa-snapchat"></i> <span>سناپچات</span>
+            <a href="https://snapchat.com/t/WtUJ1FhJ" class="btn" onclick="ttq.track('Contact');">
+                <i class="fab fa-snapchat snapchat"></i> <span>سناپچات</span>
             </a>
 
-            <a href="https://instagram.com/aryann.tech" class="btn instagram" onclick="ttq.track('Contact'); fbq('track', 'Contact');">
-                <i class="fab fa-instagram"></i> <span>ئینستاگرام</span>
+            <a href="https://instagram.com/aryann.tech" class="btn" onclick="ttq.track('Contact');">
+                <i class="fab fa-instagram instagram"></i> <span>ئینستاگرام</span>
             </a>
 
-            <a href="https://t.me/kurdagency1" class="btn telegram" onclick="ttq.track('Contact'); fbq('track', 'Contact');">
-                <i class="fab fa-telegram"></i> <span>تێلگرام</span>
+            <a href="https://t.me/kurdagency1" class="btn" onclick="ttq.track('Contact');">
+                <i class="fab fa-telegram telegram"></i> <span>تێلگرام</span>
             </a>
         </div>
 
