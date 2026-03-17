@@ -20,7 +20,7 @@
     <style>
         :root {
             --gold: #facc15;
-            --glass: rgba(15, 23, 42, 0.8);
+            --glass: rgba(15, 23, 42, 0.85);
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
@@ -43,25 +43,25 @@
         .container {
             width: 85%;
             max-width: 340px;
-            height: 85vh;
+            height: 80vh; 
             display: flex;
             flex-direction: column;
-            justify-content: space-between;
-            padding: 10px 0;
+            justify-content: center; 
+            gap: 20px;
         }
 
-        /* بەشی سەرەوە - جیاکردنەوەی باکگراوەند */
+        /* بەشی سەرەوە */
         .brand-box {
             background: rgba(255, 255, 255, 0.03);
             border: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 12px;
-            border-radius: 18px;
+            padding: 10px;
+            border-radius: 15px;
             text-align: center;
-            margin-bottom: 15px;
+            margin-bottom: 5px;
         }
 
         h1 { 
-            font-size: 1.2rem; 
+            font-size: 1.1rem; 
             color: #fff;
             font-weight: 800;
             letter-spacing: 2px;
@@ -71,9 +71,9 @@
             text-align: center;
             color: var(--gold);
             font-weight: 600;
-            font-size: 0.85rem;
-            margin-bottom: 20px;
-            opacity: 0.9;
+            font-size: 0.8rem;
+            opacity: 0.8;
+            margin-bottom: 5px;
         }
 
         /* دوگمەکان */
@@ -97,29 +97,35 @@
             transition: 0.3s;
         }
 
+        /* جوڵەی لۆگۆکان */
         .btn i {
-            font-size: 1.6rem;
+            font-size: 1.7rem;
             margin-left: 15px;
             animation: moveIcon 2.5s infinite ease-in-out;
         }
 
         @keyframes moveIcon {
             0%, 100% { transform: scale(1); }
-            50% { transform: scale(1.1) rotate(5deg); }
+            50% { transform: scale(1.15) rotate(8deg); }
         }
 
         .btn span { flex-grow: 1; text-align: right; }
 
-        .whatsapp i { color: #25D366; }
-        .viber i { color: #7360f2; }
-        .snapchat i { color: #FFFC00; }
-        .instagram i { color: #E1306C; }
+        /* لۆگۆ ملەوەنەکان */
+        .whatsapp i { color: #25D366; } 
+        .viber i { color: #7360f2; } 
+        .snapchat i { color: #FFFC00; text-shadow: 0 0 5px rgba(0,0,0,0.5); } 
+        .instagram i { 
+            background: -webkit-linear-gradient(#f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        } 
         .telegram i { color: #0088cc; }
 
         /* فۆتەر */
         .footer {
             text-align: center;
-            margin-top: 10px;
+            padding-top: 10px;
         }
 
         .footer b {
@@ -127,13 +133,13 @@
             font-size: 0.75rem;
             display: block;
             margin-bottom: 3px;
-            opacity: 0.7;
+            opacity: 0.6;
         }
 
         .footer p {
             color: #ccc;
             font-size: 0.7rem;
-            opacity: 0.5;
+            opacity: 0.4;
         }
 
     </style>
@@ -142,7 +148,7 @@
 
     <div class="container">
         
-        <div>
+        <div class="header-group">
             <div class="brand-box">
                 <h1>KURD AGENCY</h1>
             </div>
@@ -150,24 +156,24 @@
         </div>
 
         <div class="links">
-            <a href="https://wa.me/9647510386174" class="btn" onclick="ttq.track('Contact');">
-                <i class="fab fa-whatsapp whatsapp"></i> <span>واتسئەپ</span>
+            <a href="https://wa.me/9647510386174" class="btn whatsapp" onclick="ttq.track('Contact');">
+                <i class="fab fa-whatsapp"></i> <span>واتسئەپ</span>
             </a>
 
-            <a href="viber://contact?number=9647510386174" class="btn" onclick="ttq.track('Contact');">
-                <i class="fab fa-viber viber"></i> <span>ڤایبەر</span>
+            <a href="viber://contact?number=9647510386174" class="btn viber" onclick="ttq.track('Contact');">
+                <i class="fab fa-viber"></i> <span>ڤایبەر</span>
             </a>
 
-            <a href="https://snapchat.com/t/WtUJ1FhJ" class="btn" onclick="ttq.track('Contact');">
-                <i class="fab fa-snapchat snapchat"></i> <span>سناپچات</span>
+            <a href="https://snapchat.com/t/WtUJ1FhJ" class="btn snapchat" onclick="ttq.track('Contact');">
+                <i class="fab fa-snapchat"></i> <span>سناپچات</span>
             </a>
 
-            <a href="https://instagram.com/aryann.tech" class="btn" onclick="ttq.track('Contact');">
-                <i class="fab fa-instagram instagram"></i> <span>ئینستاگرام</span>
+            <a href="https://instagram.com/aryann.tech" class="btn instagram" onclick="ttq.track('Contact');">
+                <i class="fab fa-instagram"></i> <span>ئینستاگرام</span>
             </a>
 
-            <a href="https://t.me/kurdagency1" class="btn" onclick="ttq.track('Contact');">
-                <i class="fab fa-telegram telegram"></i> <span>تێلگرام</span>
+            <a href="https://t.me/kurdagency1" class="btn telegram" onclick="ttq.track('Contact');">
+                <i class="fab fa-telegram"></i> <span>تێلگرام</span>
             </a>
         </div>
 
